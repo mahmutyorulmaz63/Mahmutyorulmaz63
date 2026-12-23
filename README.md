@@ -1,20 +1,43 @@
-<h1 align="center">Hi 👋, I'm Mahmut Yorulmaz</h1>
-<h3 align="center">I am software developer from Turkey</h3>
-
-- 📫 How to reach me **mahmutyorulmazx@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/mahmut-yorulmaz-017965292/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/mahmut-yorulmaz-017965292" height="30" width="40" /></a>
-<a href="https://instagram.com/mahmutyorulmaz_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mahmutyorulmaz_" height="30" width="40" /></a>
+<p align="center">
+  <img src="assets/banner.svg" alt="Mahmut Yorulmaz, Yazılım Geliştirici" width="100%">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<h3 align="center">Merhaba, ben Mahmut 👋</h3>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mahmutyorulmaz63&show_icons=true&locale=en&layout=compact" alt="mahmutyorulmaz63" /></p>
+<p align="center">
+  Bilişim Sistemleri ve Teknolojileri öğrencisiyim, mobil uygulamalar ve web siteleri geliştiriyorum.<br>
+  Aklımdaki fikirleri çalışan projelere dönüştürmek beni mutlu ediyor. Her projede yeni bir şey öğrenmeye çalışıyorum.
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mahmutyorulmaz63&show_icons=true&locale=en" alt="mahmutyorulmaz63" /></p>
+## 💡 Neler yapıyorum?
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mahmutyorulmaz63" alt="mahmutyorulmaz63" /></a> </p>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mahmutyorulmaz63&label=Profile%20views&color=0e75b6&style=flat" alt="mahmutyorulmaz63" /> </p>
+- 📱 **Mobil:** Flutter ve Dart ile mobil uygulamalar
+- 🌐 **Web:** PHP ve MySQL ile yönetim panelli web siteleri
+- ☕ **Temeller:** Java ile algoritma ve nesne yönelimli programlama
+
+## 🧰 Kullandığım teknolojiler
+
+<table align="center">
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="42" height="42" alt="Flutter"><br><sub><b>Flutter</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="42" height="42" alt="Dart"><br><sub><b>Dart</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="42" height="42" alt="Kotlin"><br><sub><b>Kotlin</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" width="42" height="42" alt="Android"><br><sub><b>Android</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="42" height="42" alt="Java"><br><sub><b>Java</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="42" height="42" alt="Python"><br><sub><b>Python</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="42" height="42" alt="PHP"><br><sub><b>PHP</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="42" height="42" alt="HTML"><br><sub><b>HTML</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="42" height="42" alt="MySQL"><br><sub><b>MySQL</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="42" height="42" alt="SQL Server"><br><sub><b>SQL Server</b></sub></td>
+  </tr>
+</table>
+
+## 📬 Bana ulaşın
+
+<p align="center">
+  <a href="mailto:mahmutyorulmazx@gmail.com"><img src="https://img.shields.io/badge/E--posta-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta"></a>
+  <a href="https://www.linkedin.com/in/mahmut-yorulmaz-017965292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://instagram.com/mahmutyorulmaz_"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
